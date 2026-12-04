@@ -2,7 +2,7 @@
 
 Hello,
 This is an Owl Turtle ontology modelling Einstein's Zebra Puzzle. 
-Here is a wikipedia summation of the puzzle from Life International:
+Here is a wikipedia summary of the puzzle from Life International:
 
 There are five houses.
 The Englishman lives in the red house.
